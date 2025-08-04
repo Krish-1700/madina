@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #D4A574; /* saffron-400 - Warm saffron gold */
+  --color-primary-50: #FDF8F0;
+  --color-primary-100: #FAEBD7;
+  --color-primary-200: #F5D5A8;
+  --color-primary-300: #E8C088;
+  --color-primary-400: #D4A574; /* Primary */
+  --color-primary-500: #C19660;
+  --color-primary-600: #A67D4C;
+  --color-primary-700: #8B6538;
+  --color-primary-800: #704D24;
+  --color-primary-900: #553610;
+
+  /* Secondary Colors */
+  --color-secondary: #2C2C2C; /* gray-800 - Sophisticated charcoal */
+  --color-secondary-50: #F8F8F8;
+  --color-secondary-100: #F0F0F0;
+  --color-secondary-200: #E0E0E0;
+  --color-secondary-300: #C0C0C0;
+  --color-secondary-400: #A0A0A0;
+  --color-secondary-500: #808080;
+  --color-secondary-600: #606060;
+  --color-secondary-700: #404040;
+  --color-secondary-800: #2C2C2C; /* Secondary */
+  --color-secondary-900: #1A1A1A;
+
+  /* Accent Colors */
+  --color-accent: #B8860B; /* yellow-700 - Deep turmeric */
+  --color-accent-50: #FFFBF0;
+  --color-accent-100: #FFF4D6;
+  --color-accent-200: #FFE8AD;
+  --color-accent-300: #FFDC84;
+  --color-accent-400: #FFD05B;
+  --color-accent-500: #E6C332;
+  --color-accent-600: #CDB009;
+  --color-accent-700: #B8860B; /* Accent */
+  --color-accent-800: #9A6F09;
+  --color-accent-900: #7C5807;
+
+  /* Background Colors */
+  --color-background: #FEFCF7; /* cream-50 - Warm cream canvas */
+  --color-surface: #F5F2ED; /* cream-100 - Subtle depth */
+
+  /* Text Colors */
+  --color-text-primary: #1A1A1A; /* gray-900 - Maximum readability */
+  --color-text-secondary: #666666; /* gray-500 - Clear hierarchy */
+
+  /* Status Colors */
+  --color-success: #2D5016; /* green-800 - Fresh herb green */
+  --color-success-50: #F0F8E8;
+  --color-success-100: #E1F1D1;
+  --color-success-200: #C3E3A3;
+  --color-success-300: #A5D575;
+  --color-success-400: #87C747;
+  --color-success-500: #69B919;
+  --color-success-600: #4B8B13;
+  --color-success-700: #3A6D16;
+  --color-success-800: #2D5016; /* Success */
+  --color-success-900: #1F3310;
+
+  --color-warning: #B8860B; /* Same as accent - Turmeric accent */
+  
+  --color-error: #8B2635; /* red-800 - Deep paprika */
+  --color-error-50: #FDF2F4;
+  --color-error-100: #FCE4E9;
+  --color-error-200: #F9C9D3;
+  --color-error-300: #F6AEBD;
+  --color-error-400: #F393A7;
+  --color-error-500: #E85A75;
+  --color-error-600: #C73E57;
+  --color-error-700: #A63246;
+  --color-error-800: #8B2635; /* Error */
+  --color-error-900: #701A2A;
+
+  /* Shadows */
+  --shadow-card: 0 4px 12px rgba(44, 44, 44, 0.1);
+  --shadow-button: 0 2px 8px rgba(44, 44, 44, 0.08);
+  --shadow-hover: 0 6px 16px rgba(44, 44, 44, 0.12);
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 ease-out;
+    box-shadow: var(--shadow-button);
+  }
+
+  .btn-primary:hover {
+    @apply bg-primary-600;
+    box-shadow: var(--shadow-hover);
+  }
+
+  .card {
+    @apply bg-white rounded-lg p-6;
+    box-shadow: var(--shadow-card);
+  }
+
+  .text-accent-dish {
+    font-family: 'Playfair Display', serif;
+    @apply text-accent font-normal;
+  }
+}
+
+@layer utilities {
+  .parallax {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+
+  .smooth-scroll {
+    scroll-behavior: smooth;
+  }
+
+  .transition-smooth {
+    transition: all 300ms ease-out;
+  }
+}

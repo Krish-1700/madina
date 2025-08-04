@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Menu - Authentic Indian-Arabian Cuisine | New boska AL Madina</title>
+    <meta name="description" content="Explore our extensive menu of authentic Indian-Arabian dishes. From aromatic biryanis to tender grills, discover traditional flavors crafted with passion." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fboskama2893back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="font-inter bg-background text-text-primary overflow-x-hidden">
+    
+    <!-- Sticky Navigation Header -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-soft transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="home.html" class="flex items-center space-x-3">
+                                           <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+    <img src="/public/images/bosca logo.png" alt="Check Icon" class="w-6 h-6 object-contain" />
+</div>
+                        <span class="font-playfair text-xl font-semibold text-secondary">boska AL Madina</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="home.html" class="nav-link text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors duration-300">Home</a>
+                        <a href="menu.html" class="nav-link text-primary font-medium px-3 py-2 rounded-md text-sm transition-colors duration-300">Menu</a>
+                        <a href="gallery.html" class="nav-link text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors duration-300">Gallery</a>
+                        <a href="story.html" class="nav-link text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors duration-300">Our Story</a>
+                        <a href="contact.html" class="nav-link text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors duration-300">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-text-secondary hover:text-primary p-2 rounded-md transition-colors duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="home.html" class="block px-3 py-2 text-text-secondary hover:text-primary rounded-md text-base transition-colors duration-300">Home</a>
+                <a href="menu.html" class="block px-3 py-2 text-primary font-medium rounded-md text-base">Menu</a>
+                <a href="gallery.html" class="block px-3 py-2 text-text-secondary hover:text-primary rounded-md text-base transition-colors duration-300">Gallery</a>
+                <a href="story.html" class="block px-3 py-2 text-text-secondary hover:text-primary rounded-md text-base transition-colors duration-300">Our Story</a>
+                <a href="contact.html" class="block px-3 py-2 text-text-secondary hover:text-primary rounded-md text-base transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Hero Section -->
+    <section id="menu-hero" class="relative pt-20 pb-12 bg-gradient-to-br from-surface via-background to-primary-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
+                <pattern id="spice-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <circle cx="10" cy="10" r="2" fill="currentColor"/>
+                    <circle cx="5" cy="5" r="1" fill="currentColor"/>
+                    <circle cx="15" cy="15" r="1" fill="currentColor"/>
+                </pattern>
+                <rect width="100%" height="100%" fill="url(#spice-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="space-y-6">
+                <h1 class="font-playfair text-4xl sm:text-5xl lg:text-6xl font-bold text-secondary">
+                    Our <span class="text-primary">Culinary</span> Journey
+                </h1>
+                <div class="flex items-center justify-center space-x-4">
+                    <div class="h-px bg-primary w-16"></div>
+                    <p class="font-playfair text-lg sm:text-xl text-accent italic">Authentic Flavors, Traditional Recipes</p>
+                    <div class="h-px bg-primary w-16"></div>
+                </div>
+                <p class="text-lg text-text-secondary max-w-3xl mx-auto leading-relaxed">
+                    Discover our carefully curated selection of traditional Indian-Arabian dishes, each prepared with 
+                    <span class="text-accent font-medium">authentic spices</span> and 
+                    <span class="text-accent font-medium">time-honored techniques</span> passed down through generations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter Navigation -->
+    <section id="category-nav" class="sticky top-16 lg:top-20 z-40 bg-white/95 backdrop-blur-sm border-b border-gray-200 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between">
+                <div class="flex space-x-1 overflow-x-auto scrollbar-hide">
+                    <button onclick="filterCategory('all')" class="category-btn active whitespace-nowrap px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">
+                        All Items
+                    </button>
+                    <button onclick="filterCategory('biryani')" class="category-btn whitespace-nowrap px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">
+                        Biryanis
+                    </button>
+                    <button onclick="filterCategory('grill')" class="category-btn whitespace-nowrap px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">
+                        Arabian Grills
+                    </button>
+                    <button onclick="filterCategory('curry')" class="category-btn whitespace-nowrap px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">
+                        Curries
+                    </button>
+                    <button onclick="filterCategory('appetizer')" class="category-btn whitespace-nowrap px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">
+                        Appetizers
+                    </button>
+                    <button onclick="filterCategory('beverage')" class="category-btn whitespace-nowrap px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300">
+                        Beverages
+                    </button>
+                </div>
+                
+                <!-- Search and Filter -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <div class="relative">
+                        <input type="text" id="search-input" placeholder="Search dishes..." class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" />
+                        <svg class="absolute left-3 top-2.5 w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                    <button onclick="resetFilters()" class="flex items-center space-x-2 px-3 py-2 text-sm text-text-secondary hover:text-primary transition-colors duration-300">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                        <span>Reset</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <main class="py-12 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Biryanis Section -->
+            <section id="biryani-section" class="menu-category mb-16" data-category="biryani">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-secondary mb-4">
+                        Royal <span class="text-primary">Biryanis</span>
+                    </h2>
+                    <p class="text-text-secondary text-lg max-w-2xl mx-auto">
+                        Aromatic basmati rice slow-cooked in traditional dum style with premium spices and tender meats
+                    </p>
+                    <div class="w-20 h-1 bg-primary rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Chicken Biryani -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="biryani">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/biriyani.jpg" alt="Chicken Biryani" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                            </div>
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Chicken Biryani</h3>
+            
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Tender chicken marinated in yogurt and spices, layered with fragrant basmati rice and slow-cooked in traditional dum style. Served with raita and shorba.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mutton Biryani -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="biryani">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/mutton biriyani.jpg" alt="Mutton Biryani" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1563379091339-03246963d51a?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Mutton Biryani</h3>
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Premium mutton pieces slow-cooked with aromatic spices and layered with aged basmati rice. A royal feast that melts in your mouth.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                    </div>
+                                </div>
+                             
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vegetable Biryani -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="biryani">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/veg biryani.jpg" alt="Vegetable Biryani" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Vegetable Biryani</h3>
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Fresh seasonal vegetables and paneer cooked with aromatic spices and basmati rice. A delightful vegetarian masterpiece.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                             
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Arabian Grills Section -->
+            <section id="grill-section" class="menu-category mb-16" data-category="grill">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-secondary mb-4">
+                        Arabian <span class="text-primary">Grills</span>
+                    </h2>
+                    <p class="text-text-secondary text-lg max-w-2xl mx-auto">
+                        Tender meats marinated in authentic Arabian spices and grilled to perfection in our traditional tandoor
+                    </p>
+                    <div class="w-20 h-1 bg-primary rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Mixed Grill Platter -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="grill">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/kebab.jpg" alt="Mixed Grill Platter" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1574484284002-952d92456975?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                            </div>
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Kebab</h3>
+  
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+
+Kebab is a flavorful Middle Eastern dish of marinated, grilled meat, often served with bread, salad, and sauces. It’s juicy, smoky, and loved worldwide for its rich, spicy taste.                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                              
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chicken Shawarma -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="grill">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public//images/shwavarma.jpg" alt="Chicken Shawarma" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Chicken Shawarma</h3>
+                                
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Succulent chicken strips marinated in Middle Eastern spices, wrapped in fresh pita bread with tahini sauce and fresh vegetables.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                              
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lamb Kofta -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="grill">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/lamba.jpg" alt="Lamb Kofta" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Lamb Kofta</h3>
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Hand-rolled lamb meatballs seasoned with traditional Arabian herbs and spices, grilled on skewers and served with mint chutney.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                    </div>
+                                </div>
+                             
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Curries Section -->
+            <section id="curry-section" class="menu-category mb-16" data-category="curry">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-secondary mb-4">
+                        Traditional <span class="text-primary">Curries</span>
+                    </h2>
+                    <p class="text-text-secondary text-lg max-w-2xl mx-auto">
+                        Rich, flavorful curries simmered with authentic spices and served with fresh naan or steamed rice
+                    </p>
+                    <div class="w-20 h-1 bg-primary rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Butter Chicken -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="curry">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/butter chicken.jpg" alt="Butter Chicken" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                            </div>
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Butter Chicken</h3>
+                                
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Tender chicken pieces in a rich, creamy tomato-based sauce with aromatic spices. A beloved classic that defines comfort food.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                           
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Paneer Makhani -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="curry">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/panner.jpg" alt="Paneer Makhani" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Paneer Makhani</h3>
+                                
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Fresh cottage cheese cubes in a velvety tomato and cashew gravy, enriched with cream and aromatic spices. Pure vegetarian delight.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                         
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lamb Rogan Josh -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="curry">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/lamb.jpg" alt="Lamb Rogan Josh" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Lamb Rogan Josh</h3>
+                                
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Tender lamb slow-cooked in a rich gravy of yogurt, onions, and traditional Kashmiri spices. A royal dish from the valleys of Kashmir.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                    </div>
+                                </div>
+                           
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Appetizers Section -->
+            <section id="appetizer-section" class="menu-category mb-16" data-category="appetizer">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-secondary mb-4">
+                        Delicious <span class="text-primary">Appetizers</span>
+                    </h2>
+                    <p class="text-text-secondary text-lg max-w-2xl mx-auto">
+                        Perfect starters to awaken your palate with authentic flavors and traditional preparations
+                    </p>
+                    <div class="w-20 h-1 bg-primary rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Hummus with Pita -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="appetizer">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/Hummus.jpg" alt="Hummus with Pita" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Hummus with Pita</h3>
+                                
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Creamy chickpea dip blended with tahini, olive oil, and garlic, served with warm pita bread and fresh vegetables.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                        
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chicken Tikka -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="appetizer">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/tikka.jpg" alt="Chicken Tikka" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                                
+                            </div>
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-error" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Chicken Tikka</h3>
+                             
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Succulent chicken pieces marinated in yogurt and spices, grilled in our tandoor until perfectly charred and tender.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                             
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Samosa Platter -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="appetizer">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/Samosa Platter.jpg" alt="Samosa Platter" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Samosa Platter</h3>
+                        
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Crispy triangular pastries filled with spiced potatoes and peas, served with mint and tamarind chutneys.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Spice Level:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Beverages Section -->
+            <section id="beverage-section" class="menu-category mb-16" data-category="beverage">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-secondary mb-4">
+                        Refreshing <span class="text-primary">Beverages</span>
+                    </h2>
+                    <p class="text-text-secondary text-lg max-w-2xl mx-auto">
+                        Traditional drinks and modern refreshments to complement your dining experience
+                    </p>
+                    <div class="w-20 h-1 bg-primary rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Mango Lassi -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="beverage">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/Mango Lassi.jpg" alt="Mango Lassi" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                            </div>
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Mango Lassi</h3>
+                                
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Creamy yogurt drink blended with fresh mango pulp and a touch of cardamom. The perfect cooling companion to spicy dishes.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Sweetness:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    </div>
+                                </div>
+                              
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Masala Chai -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="beverage">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/Masala Chai.jpg" alt="Masala Chai" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1571934811356-5cc061b6821f?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Masala Chai</h3>
+                              
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Traditional Indian tea brewed with aromatic spices including cardamom, cinnamon, and ginger. Served hot with milk and sugar.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Strength:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                    </div>
+                                </div>
+                           
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fresh Lime Soda -->
+                    <div class="menu-item card group hover:shadow-hover transition-all duration-300 transform hover:-translate-y-1" data-category="beverage">
+                        <div class="relative overflow-hidden rounded-xl mb-4">
+                            <img src="/public/images/Fresh Lime Soda.jpg" alt="Fresh Lime Soda" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 right-3 flex space-x-1">
+                                <span class="bg-white/90 backdrop-blur-sm p-1 rounded-full">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between">
+                                <h3 class="font-playfair text-xl font-semibold text-secondary">Fresh Lime Soda</h3>
+                             
+                            </div>
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Refreshing blend of fresh lime juice, soda water, and a pinch of black salt. Available sweet, salty, or mixed.
+                            </p>
+                            <div class="flex items-center justify-between pt-2">
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs text-text-secondary">Refreshment:</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                    </div>
+                                </div>
+                           
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+   
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+    <img src="/public/images/bosca logo.png" alt="Check Icon" class="w-6 h-6 object-contain" />
+</div>
+
+                        <span class="font-playfair text-xl font-semibold">New boska AL Madina</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Where tradition meets taste. Experience authentic Indian-Arabian cuisine crafted with passion and served with warmth.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-4">
+                    <h3 class="font-playfair text-lg font-semibold">Quick Links</h3>
+                    <div class="space-y-2">
+                        <a href="home.html" class="block text-gray-300 hover:text-primary transition-colors duration-300 text-sm">Home</a>
+                        <a href="menu.html" class="block text-gray-300 hover:text-primary transition-colors duration-300 text-sm">Menu</a>
+                        <a href="gallery.html" class="block text-gray-300 hover:text-primary transition-colors duration-300 text-sm">Gallery</a>
+                        <a href="story.html" class="block text-gray-300 hover:text-primary transition-colors duration-300 text-sm">Our Story</a>
+                        <a href="contact.html" class="block text-gray-300 hover:text-primary transition-colors duration-300 text-sm">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-4">
+                    <h3 class="font-playfair text-lg font-semibold">Contact Info</h3>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span class="text-gray-300">INTERNATIONAL CITY N12, PERSIA CLUSTER</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-4 h-4 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <a href="tel:+919876543210" class="text-gray-300 hover:text-primary transition-colors duration-300">+971 50 658 9496 </a>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-4 h-4 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <a href="mailto:Fayiskader5171@gmail.com" class="text-gray-300 hover:text-primary transition-colors duration-300">Fayiskader5171@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2025 New boska AL Madina. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Menu Functionality -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Category filtering
+        function filterCategory(category) {
+            const menuItems = document.querySelectorAll('.menu-item');
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            
+            // Update active button
+            categoryBtns.forEach(btn => {
+                btn.classList.remove('active', 'bg-primary', 'text-white');
+                btn.classList.add('text-text-secondary', 'hover:text-primary', 'hover:bg-primary/10');
+            });
+            
+            event.target.classList.add('active', 'bg-primary', 'text-white');
+            event.target.classList.remove('text-text-secondary', 'hover:text-primary', 'hover:bg-primary/10');
+            
+            // Filter items
+            menuItems.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'block';
+                    item.classList.add('animate-fade-in');
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Search functionality
+        const searchInput = document.getElementById('search-input');
+        if (searchInput) {
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                const menuItems = document.querySelectorAll('.menu-item');
+                
+                menuItems.forEach(item => {
+                    const title = item.querySelector('h3').textContent.toLowerCase();
+                    const description = item.querySelector('p').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        }
+
+        // Reset filters
+        function resetFilters() {
+            const searchInput = document.getElementById('search-input');
+            if (searchInput) {
+                searchInput.value = '';
+            }
+            filterCategory('all');
+        }
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/95', 'shadow-soft');
+            } else {
+                navbar.classList.remove('shadow-soft');
+            }
+        });
+
+        // Initialize category buttons styling
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            categoryBtns.forEach(btn => {
+                if (btn.classList.contains('active')) {
+                    btn.classList.add('bg-primary', 'text-white');
+                } else {
+                    btn.classList.add('text-text-secondary', 'hover:text-primary', 'hover:bg-primary/10');
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe menu sections for animation
+        document.querySelectorAll('.menu-category').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
